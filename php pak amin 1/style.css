@@ -1,0 +1,59 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    margin: 20px;
+}
+
+h2 {
+    color: #333;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background: #4CAF50;
+    color: white;
+}
+
+.btn, .btn-edit, .btn-delete, .btn-back {
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    color: white;
+    margin: 3px;
+}
+
+.btn { background: #4CAF50; }
+.btn-edit { background: #2196F3; }
+.btn-delete { background: #f44336; }
+.btn-back { background: gray; }
+
+form {
+    background: white;
+    padding: 20px;
+    width: 350px;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 6px;
+    margin-top: 5px;
+}

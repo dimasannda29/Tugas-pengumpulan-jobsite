@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesona Pulau Papua</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1>Pesona Pulau Papua</h1>
+            <p>Keindahan Alam dan Budaya Tanah Papua</p>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <!-- Sidebar -->
+        <div class="sidebar" id="sidebar">
+            <button class="toggle-btn" id="toggleBtn">☰</button>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="#beranda" class="nav-link">Beranda</a></li>
+                    <li><a href="#destinasi" class="nav-link">Destinasi Wisata</a></li>
+                    <li><a href="#budaya" class="nav-link">Budaya Papua</a></li>
+                    <li><a href="#kuliner" class="nav-link">Kuliner Khas</a></li>
+                    <li><a href="#kontak" class="nav-link">Kontak</a></li>
+                    <li><a href="https://www.indonesia.travel/id/id/destinations/maluku-papua" target="_blank" class="nav-link">Info Wisata Resmi</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <!-- Main Content -->
+        <div class="content" id="content">
+            <!-- Beranda Section -->
+            <section id="beranda" class="section">
+                <h2>Selamat Datang di Pulau Papua</h2>
+                <p>Pulau Papua adalah pulau terbesar kedua di dunia yang terletak di bagian timur Indonesia. Pulau ini terkenal dengan keanekaragaman hayati, budaya yang kaya, dan keindahan alam yang memukau.</p>
+                
+                <!-- Image Slider -->
+                <div class="slider-container">
+                    <div class="slider">
+                        <div class="slide active">
+                            <img src="raja-ampat-1-1024x640.webp" alt="Raja Ampat">
+                            <div class="caption">Raja Ampat - Surga Bawah Laut Dunia</div>
+                        </div>
+                        <div class="slide">
+                            <img src="lembah-baliem-di-papua-foto-istockphotoandersen_oystein-eo8a.jpeg" alt="Lembah Baliem">
+                            <div class="caption">Lembah Baliem - Keindahan Pegunungan Papua</div>
+                        </div>
+                        <div class="slide">
+                            <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Danau Sentani">
+                            <div class="caption">Danau Sentani - Danau Terbesar di Papua</div>
+                        </div>
+                        <div class="slide">
+                            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Taman Nasional Lorentz">
+                            <div class="caption">Taman Nasional Lorentz - Warisan Dunia UNESCO</div>
+                        </div>
+                    </div>
+                    <div class="slider-controls">
+                        <button class="prev-btn">❮</button>
+                        <button class="next-btn">❯</button>
+                    </div>
+                    <div class="slider-dots">
+                        <span class="dot active" data-slide="0"></span>
+                        <span class="dot" data-slide="1"></span>
+                        <span class="dot" data-slide="2"></span>
+                        <span class="dot" data-slide="3"></span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Destinasi Wisata Section -->
+            <section id="destinasi" class="section">
+                <h2>Destinasi Wisata Papua</h2>
+                <div class="destination-grid">
+                    <div class="destination-card">
+                        <h3>Raja Ampat</h3>
+                        <p>Kepulauan Raja Ampat terkenal dengan keanekaragaman hayati laut terbesar di dunia. Tempat ini merupakan surga bagi penyelam dengan terumbu karang yang masih alami.</p>
+                    </div>
+                    <div class="destination-card">
+                        <h3>Lembah Baliem</h3>
+                        <p>Lembah Baliem di Pegunungan Jayawijaya menawarkan pemandangan alam yang menakjubkan dan budaya suku Dani yang masih tradisional.</p>
+                    </div>
+                    <div class="destination-card">
+                        <h3>Danau Sentani</h3>
+                        <p>Danau terbesar di Papua ini dikelilingi oleh perbukitan hijau dan menjadi lokasi Festival Danau Sentani yang terkenal.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Budaya Papua Section -->
+            <section id="budaya" class="section">
+                <h2>Budaya Papua</h2>
+                <p>Papua memiliki keragaman budaya yang sangat kaya dengan lebih dari 250 suku asli. Setiap suku memiliki bahasa, adat istiadat, dan tradisi yang unik.</p>
+                <ul>
+                    <li>Rumah Honai - Rumah tradisional suku Dani</li>
+                    <li>Tarian Perang - Tarian tradisional yang penuh semangat</li>
+                    <li>Pakaian Adat - Koteka dan rok rumbai dari daun sagu</li>
+                    <li>Festival Lembah Baliem - Festival budaya tahunan terbesar di Papua</li>
+                </ul>
+            </section>
+
+            <!-- Kuliner Khas Section -->
+            <section id="kuliner" class="section">
+                <h2>Kuliner Khas Papua</h2>
+                <div class="food-grid">
+                    <div class="food-card">
+                        <h3>Papeda</h3>
+                        <p>Makanan pokok masyarakat Papua yang terbuat dari sagu, biasanya disajikan dengan ikan kuah kuning.</p>
+                    </div>
+                    <div class="food-card">
+                        <h3>Ikan Bakar Manokwari</h3>
+                        <p>Ikan segar dibakar dengan bumbu khas Papua yang kaya rempah.</p>
+                    </div>
+                    <div class="food-card">
+                        <h3>Udang Selingkuh</h3>
+                        <p>Hidangan laut khas Papua dengan cita rasa yang unik dan menggugah selera.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Kontak Section -->
+            <section id="kontak" class="section">
+                <h2>Kontak</h2>
+                <p>Untuk informasi lebih lanjut tentang wisata di Papua, silakan hubungi:</p>
+                <div class="contact-info">
+                    <p><strong>Pariwisata Papua</strong></p>
+                    <p>Email: @dimas</p>
+                    <p>Telepon: +62 858 7022 1017</p>
+                    <p>Alamat: Jl. Papua </p>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Pesona Pulau Papua.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
